@@ -1,0 +1,191 @@
+# SQL Data Analysis on Amazon Sales Report
+
+## Project Overview
+
+This project demonstrates SQL-based data analysis using a real-world Amazon Sales dataset. The project involves importing large datasets into MySQL, performing data analysis using SQL queries, and generating business insights.
+
+The analysis covers essential SQL concepts including filtering, sorting, grouping, aggregate functions, joins, subqueries, views, and indexes.
+
+---
+
+## Objective
+
+The objective of this project is to analyze Amazon sales data and gain meaningful business insights using SQL.
+
+---
+
+## Tools Used
+
+- MySQL Workbench
+- MySQL Server
+- Microsoft Excel
+- GitHub
+
+---
+
+## Dataset
+
+The project uses the following datasets:
+
+- Amazon Sale Report
+- International Sales Report
+
+The datasets contain information about:
+
+- Orders
+- Products (SKU)
+- Categories
+- Sales Amount
+- Quantity
+- Customer Location
+- Shipping Status
+- International Sales
+
+---
+
+## Database Name
+
+```
+ecommerce_analysis
+```
+
+---
+
+## Tables Used
+
+### 1. amazon_sale_report
+
+Contains:
+
+- Order ID
+- Order Date
+- Status
+- SKU
+- Category
+- Quantity
+- Amount
+- City
+- State
+- Country
+- Courier Status
+- Sales Channel
+
+### 2. international_sales_report
+
+Contains:
+
+- Date
+- Customer
+- SKU
+- Style
+- Size
+- Rate
+- Gross Amount
+
+---
+
+## SQL Concepts Implemented
+
+- SELECT
+- WHERE
+- ORDER BY
+- GROUP BY
+- Aggregate Functions
+  - COUNT()
+  - SUM()
+  - AVG()
+  - MAX()
+  - MIN()
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- Subqueries
+- Views
+- Indexes
+
+---
+
+## Business Insights
+
+The project provides insights such as:
+
+- Total Revenue
+- Total Orders
+- Average Order Value
+- Highest and Lowest Sales
+- State-wise Sales Analysis
+- Category-wise Sales Analysis
+- Courier Status Analysis
+- Sales Channel Performance
+- International Sales Comparison
+
+---
+
+## Files Included
+
+```
+Task-4-SQL-Data-Analysis
+│
+├── Dataset
+│     ├── amazon_sale_report.csv
+│     └── international_sales_report.csv
+│
+├── SQL
+│     └── task4_queries.sql
+│
+├── Screenshots
+│     ├── select.png
+│     ├── where.png
+│     ├── orderby.png
+│     ├── groupby.png
+│     ├── aggregate.png
+│     ├── inner_join.png
+│     ├── left_join.png
+│     ├── right_join.png
+│     ├── subquery.png
+│     ├── view.png
+│     └── index.png
+│
+└── README.md
+```
+
+---
+
+## Key SQL Queries Performed
+
+- Display all sales records
+- Filter orders based on status
+- Sort orders by sales amount
+- Calculate total revenue
+- Group sales by state
+- Find average order value
+- Join Amazon and International Sales datasets
+- Create SQL Views
+- Create Indexes for performance optimization
+
+---
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+- Database creation and management
+- Importing CSV datasets into MySQL
+- Writing SQL queries for business analysis
+- Using joins to combine multiple tables
+- Creating Views and Indexes
+- Extracting business insights from real-world data
+
+---
+
+## Conclusion
+
+This project demonstrates practical SQL skills for data analysis using a real-world Amazon sales dataset. It showcases the ability to manage databases, perform analytical queries, and derive actionable insights, making it a valuable addition to a Data Analyst portfolio.
+
+---
+
+
+
+Bachelor of Engineering (Computer Science)
+
+GitHub: *Add your GitHub profile link here*
